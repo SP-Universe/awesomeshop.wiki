@@ -1,0 +1,1 @@
+[Plugin-Site](https://www.curseforge.com/minecraft/mc-mods/awesome-shop) | [Contact the author](mailto:kontakt@stevenpaw.de) | Licensed under Creative Commons Attribution-NonCommercial 3.0 Unported 
