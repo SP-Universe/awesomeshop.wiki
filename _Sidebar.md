@@ -1,2 +1,2 @@
-# Materials
-[##Awesomnium](https://github.com/Steven-Paw-Design/awesomeshop/wiki/Awesomnium)
+# Home
+##[Awesomnium](https://github.com/Steven-Paw-Design/awesomeshop/wiki/Awesomnium)
