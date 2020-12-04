@@ -1,4 +1,5 @@
 # [Home](https://github.com/Steven-Paw-Design/awesomeshop/wiki)
-# Materials
+# Blocks
+**[Awesomnium-Blocks](https://github.com/Steven-Paw-Design/awesomeshop/wiki/Awesomnium)**
 
-**[Awesomnium](https://github.com/Steven-Paw-Design/awesomeshop/wiki/Awesomnium)**
+**[Ducatium-Blocks](https://github.com/Steven-Paw-Design/awesomeshop/wiki/Awesomnium)**
