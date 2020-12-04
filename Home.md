@@ -18,7 +18,7 @@ Awesome-Shop (Work in Progress)
 
 Drugar-Flag
 
-Advent-Decorations
+Advent-Decorations (Work in Progress)
 
 ## Items
 **Awesomnium**
