@@ -12,16 +12,35 @@ Diagonal Awesomnium-Block
 
 Ducatium-Ore
 
-Shredder
+Deco-Blocks
 
-Awesome-Shop (Work in Progress)
+Crystallum
 
-Drugar-Flag
+Cardboard-Box
 
-Advent-Decorations (Work in Progress)
+Present
+
+Awesome-Chest
+
+## Armor
+Awesomnium-Armor
+
+Depressnium-Armor
+
+## Tools
+Awesomnium-Tools
+
+Depressnium-Tools
+
+Highlighter
+
+Hand-Miner
+
+## Food
+Poison-Apple
 
 ## Items
-**Awesomnium**
+Awesome-Core
 
 Awesomnium-Crystal
 
@@ -29,62 +48,16 @@ Awesomnium-Particles
 
 Awesomnium-Stick
 
-Awesomnium-Axe
-
-Awesomnium-Hoe
-
-Awesomnium-Pickaxe
-
-Awesomnium-Shovel
-
-Awesomnium-Sword
-
-Awesomnium-Helmet
-
-Awesomnium-Chestplate
-
-Awesomnium-Leggings
-
-Awesomnium-Boots
-
-***
-**Depressnium**
-
 Depressnium-Crystal
 
 Depressnium-Particles
 
 Depressnium-Stick
 
-Depressnium-Axe
-
-Depressnium-Hoe
-
-Depressnium-Pickaxe
-
-Depressnium-Shovel
-
-Depressnium-Sword
-
-Depressnium-Helmet (Work in Progress)
-
-Depressnium-Chestplate (Work in Progress)
-
-Depressnium-Leggings (Work in Progress)
-
-Depressnium-Boots (Work in Progress)
-
-***
-**Other**
-
 Ducatium-Slime
 
-Highlighter
+Prisma
 
-Poison-Apple
+Ducttape
 
-Awesome-Core
-
-## Mobs
-
-Ducat-Snail (Work in Progress)
+Cardboard
