@@ -4,13 +4,9 @@ This is a work-in-progress-Mod
 So is the wiki...
 
 ## Blocks
-Awesomnium-Ore
+Ores
 
-Awesomnium-Block
-
-Diagonal Awesomnium-Block
-
-Ducatium-Ore
+Awesomnium-Blocks
 
 Deco-Blocks
 
